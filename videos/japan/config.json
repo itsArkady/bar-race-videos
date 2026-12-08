@@ -1,0 +1,15 @@
+{
+  "title": "Immigrants in Japan by Country of Origin",
+  "title_flag": "jp",
+  "data": "data/immigrants_japan.csv",
+  "place": "Japan",
+  "unit": "people",
+  "source": "Source: UN DESA International Migrant Stock 2024",
+  "credit": "Object: Japan Airlines 787-9 photo by N509FZ, Wikimedia Commons (CC BY-SA 4.0)",
+  "hero": "hero.png",
+  "channel": {
+    "name": "",
+    "handle": "",
+    "logo": ""
+  }
+}

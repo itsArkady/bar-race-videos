@@ -1,0 +1,5 @@
+assets/models/
+*.mp4
+preview.png
+__pycache__/
+*.wav

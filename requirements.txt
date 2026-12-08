@@ -1,0 +1,7 @@
+pillow
+numpy
+scipy
+openpyxl
+pycountry
+kokoro-onnx
+soundfile
